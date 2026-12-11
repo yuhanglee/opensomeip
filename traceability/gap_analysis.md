@@ -1,11 +1,11 @@
 # ASPICE Traceability Gap Analysis Report
 
-Generated: 2026-12-08 05:29:25
+Generated: 2026-12-11 10:13:52
 
 ## Summary
 
-- **Total Requirements**: 708
-- **Fully Traced (impl + tests)**: 655 (92.5%)
+- **Total Requirements**: 709
+- **Fully Traced (impl + tests)**: 656 (92.5%)
 - **Missing Implementation**: 53
 - **Missing Tests**: 1
 - **Missing Spec Links (all)**: 162
@@ -21,7 +21,7 @@ Generated: 2026-12-08 05:29:25
 | Other | 98 | 97 (99%) | 97 (99%) | 94 (96%) |
 | Plugin (derived) | 5 | 5 (100%) | 5 (100%) | 3 (60%) |
 | Serialization | 75 | 53 (71%) | 75 (100%) | 75 (100%) |
-| Service Discovery | 173 | 170 (98%) | 173 (100%) | 173 (100%) |
+| Service Discovery | 174 | 171 (98%) | 174 (100%) | 174 (100%) |
 | Transport Layer | 34 | 33 (97%) | 34 (100%) | 32 (94%) |
 | Transport Protocol | 65 | 65 (100%) | 65 (100%) | 64 (98%) |
 
@@ -29,11 +29,12 @@ Generated: 2026-12-08 05:29:25
 **Note**: Implementation-derived requirements may omit direct spec links. The exemption
 matches `validate_requirements.py`: an ID containing `_E0`, `_ARCH_`, `PLUGIN`, or `MY_`;
 an ID starting with `REQ_CAPI_` or `REQ_PAL_`; an ID ending with `_ATOM`; or one of
-`REQ_E2E_RECEIVE_001`, `REQ_TRANSPORT_030`, `REQ_MSG_151` (local API contracts with no spec ID).
+`REQ_E2E_RECEIVE_001`, `REQ_TRANSPORT_030`, `REQ_MSG_151` (local API contracts with no spec ID),
+or `REQ_SD_123` (IPv6 SD endpoint option, unlinked until that codec lands).
 `REQ_MSG_150` and `REQ_TRANSPORT_026` stay known-unlinked and are not exemptions.
 
 - **Spec-Derived Requirements**: 479
-- **Implementation-Derived Requirements**: 229
+- **Implementation-Derived Requirements**: 230
 
 ### Priority Breakdown
 
@@ -41,14 +42,14 @@ an ID starting with `REQ_CAPI_` or `REQ_PAL_`; an ID ending with `_ATOM`; or one
 |----------|-------|-------------|--------|----------|
 | Critical | 32 | 32 | 32 | 100% |
 | High | 56 | 56 | 56 | 100% |
-| Medium | 436 | 404 | 435 | 93% |
+| Medium | 437 | 405 | 436 | 93% |
 | Low | 184 | 163 | 184 | 89% |
 
 ### Test Coverage Breakdown
 
 | Test Type | Count |
 |-----------|-------|
-| Unit Tests | 652 |
+| Unit Tests | 684 |
 | Integration Tests | 22 |
 | System Tests | 6 |
 
@@ -303,7 +304,7 @@ These requirements match the implementation-derived exemption and do not need sp
 ### SWE.1 (Software Requirements Analysis)
 - **Status**: ⚠️ PARTIAL - Some spec-derived requirements missing links
 - **Details**: Spec-derived requirements must satisfy at least one specification requirement
-- **Derived Requirements**: 229 implementation-derived requirements do not require spec links
+- **Derived Requirements**: 230 implementation-derived requirements do not require spec links
 
 ### SWE.3 (Software Architectural Design)
 - **Status**: ❌ FAIL - Missing implementations
